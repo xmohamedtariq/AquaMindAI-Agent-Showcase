@@ -1,0 +1,50 @@
+/* Editorial architecture and tour. No global layout or navigation overrides. */
+.am-architecture-intro {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,76px);align-items:end;margin-bottom:34px}
+.am-runtime {border-left:1px solid var(--line);padding:4px 0 4px 24px}
+.am-runtime-steps {display:flex;flex-wrap:wrap;gap:5px 8px;list-style:none;padding:0;margin:12px 0;color:var(--ink);font-size:.82rem;font-weight:600}
+.am-runtime-steps li:not(:last-child)::after {content:'\2192';color:var(--blue);margin-left:8px}
+.am-architecture-panel {border:1px solid var(--line);background:var(--white)}
+.am-stages {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.am-stages button {background:transparent;border:0;border-right:1px solid var(--line);border-bottom:3px solid transparent;display:flex;flex-direction:column;text-align:left;padding:clamp(12px,2vw,24px);gap:8px;color:var(--ink);font-size:clamp(.75rem,1.2vw,.96rem);font-weight:600;transition:background .2s,color .2s;min-width:0;overflow-wrap:anywhere}
+.am-stages button:last-child {border-right:0}
+.am-stages button[aria-pressed=true] {background:var(--tint);border-bottom-color:var(--blue);color:var(--blue)}
+.am-stages button:hover {background:var(--tint)}
+.am-step-number {font-size:.72rem;color:var(--blue);font-variant-numeric:tabular-nums}
+.am-stage-detail {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,4vw,64px);padding:clamp(18px,3vw,40px);animation:am-detail-enter .32s ease-out both}
+.am-stage-detail h3,.am-tour-focus h3 {font-family:var(--heading);font-weight:400;font-size:clamp(1.8rem,3vw,2.55rem);line-height:1.05;color:var(--ink);margin:10px 0 12px}
+.am-stage-detail p:not(.eyebrow),.am-tour-focus>p {font-size:.94rem;line-height:1.65}
+.am-source-link {display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;color:var(--blue);margin-top:14px}
+.am-source-link svg,.am-architecture-footer svg,.am-tour-end svg {flex-shrink:0}
+.am-stage-tools {border-left:1px solid var(--line-light);padding-left:24px;min-width:0}
+.am-stage-tools ul {list-style:none;padding:0;margin:12px 0 15px;display:grid;gap:7px}
+.am-stage-tools li {background:var(--tint);padding:8px 10px;overflow-wrap:anywhere;font-size:.78rem;line-height:1.5;color:var(--blue)}
+.am-stage-tools .am-boundary {font-size:.83rem;color:var(--muted);border-top:1px solid var(--line-light);padding-top:12px}
+.am-architecture-footer {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 20px;border-top:1px solid var(--line-light);padding:13px clamp(18px,3vw,40px);font-size:.76rem;color:var(--muted)}
+.am-architecture-footer a,.am-tour-end a {display:inline-flex;align-items:center;gap:6px}
+.am-product-tour {margin-top:clamp(54px,7vw,96px);scroll-margin-top:85px}
+.am-tour-intro {max-width:780px;margin-bottom:28px}
+.am-tour-grid {display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:clamp(20px,4vw,56px);align-items:start}
+.am-hotspot-map {position:relative;background:var(--white);border:1px solid var(--line);padding:0;isolation:isolate}
+.am-hotspot-map img {width:100%;height:auto;display:block}
+.am-hotspot {position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;min-width:30px;min-height:30px;padding:0;border:2px solid white;border-radius:50%;background:var(--blue);color:white;font-size:.8rem;font-weight:700;box-shadow:0 1px 5px #102d3a55;transition:box-shadow .2s,background .2s;z-index:1}
+.am-hotspot[aria-pressed=true] {background:var(--ink);box-shadow:0 0 0 4px #a1d3e3,0 2px 6px #102d3a66;z-index:2}
+.am-hotspot:hover {background:var(--ink)}
+.am-tour-choices {display:grid;gap:0;border-top:1px solid var(--line);margin-top:18px}
+.am-tour-choices button {border:0;border-bottom:1px solid var(--line);background:transparent;display:grid;grid-template-columns:26px minmax(0,1fr) 16px;gap:9px;align-items:center;padding:12px 9px;font-weight:600;font-size:.86rem;color:var(--ink);text-align:left;min-height:44px;transition:background .2s}
+.am-tour-choices button span,.am-tour-choices button svg {color:var(--blue);font-size:.73rem}
+.am-tour-choices button:hover,.am-tour-choices button[aria-pressed=true] {background:var(--tint)}
+.am-tour-choices button[aria-pressed=true] {color:var(--blue);box-shadow:inset 3px 0 var(--blue)}
+.am-tour-focus {background:var(--white);border:1px solid var(--line);padding:clamp(16px,2.4vw,30px);min-width:0}
+.am-tour-focus-header {display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.am-tour-focus-header .am-source-link {margin:0}
+.am-focus-image {margin-top:20px;background:var(--tint);border:1px solid var(--line-light);padding:clamp(6px,1vw,12px);display:flex;align-items:center;justify-content:center;min-height:80px;animation:am-detail-enter .34s ease-out both}
+.am-focus-image img {display:block;max-width:100%;width:100%;height:auto;max-height:440px;object-fit:contain}
+.am-focus-investigation img {width:auto;max-height:440px}
+.am-tour-controls {display:flex;justify-content:space-between;gap:8px;margin-top:16px}
+.am-tour-controls .button {font-size:.78rem;padding:8px 14px;min-height:38px}
+.am-tour-controls button:disabled {opacity:.4;cursor:not-allowed}
+.am-tour-end {display:flex;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;align-items:baseline;border-top:1px solid var(--line);padding-top:12px;margin-top:25px}
+.am-tour-end .small-note,.am-tour-end .text-links {margin:0}
+@keyframes am-detail-enter {from {opacity:.35;transform:translateY(5px)}to {opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.am-architecture-intro,.am-stage-detail,.am-tour-grid {grid-template-columns:minmax(0,1fr);gap:24px}.am-runtime {border-left:0;border-top:1px solid var(--line);padding:18px 0 0}.am-stage-tools {border-left:0;border-top:1px solid var(--line-light);padding:16px 0 0}.am-stage-detail {padding:20px}.am-architecture-intro{margin-bottom:24px}.am-stages {grid-template-columns:repeat(2,minmax(0,1fr))}.am-stages button {border-bottom:1px solid var(--line);min-height:64px;gap:4px;padding:12px 14px}.am-stages button[aria-pressed=true] {box-shadow:inset 3px 0 var(--blue);border-bottom-color:var(--line)}.am-stages button:last-child {grid-column:1/-1}.am-hotspot{min-width:28px;min-height:28px}.am-tour-focus{padding:16px}.am-focus-image img{max-height:380px}}
+@media(prefers-reduced-motion:reduce){.am-stage-detail,.am-focus-image {animation:none}.am-stages button,.am-hotspot,.am-tour-choices button {transition:none}}

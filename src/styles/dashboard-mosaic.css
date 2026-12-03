@@ -1,0 +1,51 @@
+.am-mosaic {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, .96fr) minmax(0, .86fr);
+  grid-template-areas: 'invest op op' 'invest perf perf' 'invest flow system';
+  gap: clamp(7px, 1vw, 14px);
+  align-items: start;
+  padding: 5px 1px 12px;
+  min-width: 0;
+  isolation: isolate;
+}
+.am-tile {
+  display: block;
+  min-width: 0;
+  text-decoration: none;
+  padding: 5px;
+  background: #fff;
+  border: 1px solid #ccd9da;
+  border-radius: 7px;
+  box-shadow: 0 5px 15px rgba(16,45,58,.055);
+  transition: transform 260ms cubic-bezier(.22,1,.36,1), box-shadow 260ms ease, border-color 260ms ease;
+  animation: am-mosaic-enter 740ms cubic-bezier(.22,1,.36,1) backwards;
+}
+.am-tile-investigation { grid-area: invest; margin-top: 13px; animation-delay: 60ms; }
+.am-tile-operating-metrics { grid-area: op; animation-delay: 150ms; }
+.am-tile-performance-metrics { grid-area: perf; animation-delay: 240ms; }
+.am-tile-flow-trend { grid-area: flow; animation-delay: 330ms; }
+.am-tile-system-view { grid-area: system; margin-top: 12px; animation-delay: 420ms; }
+.am-tile-label { display: flex; justify-content: space-between; align-items: center; gap: 4px; padding: 5px 3px 7px; color: #07658a; font-size: clamp(.58rem, .8vw, .75rem); font-weight: 600; line-height: 1.25; }
+.am-tile-label svg { flex: 0 0 auto; }
+.hero-dashboard .am-tile img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; border-radius: 3px; }
+@keyframes am-mosaic-enter {
+  from { opacity: 0; transform: translateY(20px) scale(.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .am-tile:hover { transform: translateY(-5px) scale(1.025); border-color: #07658a; box-shadow: 0 14px 28px rgba(16,45,58,.12); z-index: 2; }
+}
+@media (max-width: 760px) {
+  .am-mosaic { gap: 9px; }
+  .am-tile-label { font-size: .68rem; }
+}
+@media (max-width: 480px) {
+  .am-mosaic { grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-areas: 'op op' 'perf perf' 'invest flow' 'invest system'; }
+  .am-tile-investigation, .am-tile-system-view { margin-top: 0; }
+  .am-tile { padding: 4px; }
+  .am-tile-label { font-size: .62rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .am-tile { animation: none !important; transition: none !important; }
+  .am-tile:hover { transform: none; }
+}

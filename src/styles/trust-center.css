@@ -1,0 +1,43 @@
+.trust-center { background: var(--paper); }
+.trust-intro { align-items: center; }
+.trust-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.trust-metrics > div { padding:24px 20px 24px 0; min-width:0; }
+.trust-metrics > div:nth-child(even) { border-left:1px solid var(--line); padding-left:24px; }
+.trust-metrics > div:nth-child(-n+2) { border-bottom:1px solid var(--line); }
+.trust-metrics strong { display:block; font-family:var(--heading); font-weight:400; font-size:clamp(2.4rem,4vw,4rem); line-height:1; color:var(--blue); font-variant-numeric:tabular-nums; }
+.trust-metrics h3 { font-size:.93rem; font-weight:600; margin:10px 0 2px; }
+.trust-metrics p { font-size:.75rem; color:var(--muted); }
+.trust-scope { margin-top:clamp(32px,5vw,60px); background:var(--tint); border-left:2px solid var(--blue); display:flex; align-items:flex-start; gap:14px; padding:18px 22px; }
+.trust-scope-mark { width:22px; height:22px; flex:0 0 22px; border:1px solid var(--blue); color:var(--blue); text-align:center; border-radius:50%; font-weight:600; line-height:20px; }
+.trust-scope h3,.trust-boundary-list h3 { font-size:1rem; font-weight:600; margin-bottom:6px; }
+.trust-scope p,.trust-boundary-list p { font-size:.9rem; max-width:85ch; }
+.trust-library { margin-top:clamp(32px,5vw,64px); }
+.trust-library-title { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 20px; }
+.trust-library-title h3 { font-family:var(--heading); font-size:2.25rem; font-weight:400; line-height:1.1; }
+.trust-library-title p { font-size:.85rem; color:var(--muted); }
+.trust-filters { display:flex; flex-wrap:wrap; gap:6px 20px; margin-top:22px; border-bottom:1px solid var(--line); }
+.trust-filters button { background:none; border:0; border-bottom:2px solid transparent; margin-bottom:-1px; padding:10px 2px; color:var(--muted); font-size:.87rem; font-weight:500; }
+.trust-filters button[aria-pressed='true'] { color:var(--blue); border-color:var(--blue); font-weight:700; }
+.trust-count { font-size:.76rem; color:var(--muted); margin:14px 0 8px; }
+.trust-record { border-bottom:1px solid var(--line); }
+.trust-record > summary { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,auto) 16px; align-items:center; gap:12px; list-style:none; padding:15px 0; }
+.trust-record > summary::-webkit-details-marker { display:none; }
+.trust-record-name,.trust-record-scope { display:block; }
+.trust-record-name { font-size:.97rem; color:var(--ink); }
+.trust-record-scope { font-size:.76rem; font-weight:400; color:var(--muted); margin-top:3px; }
+.trust-record strong { font-size:.86rem; color:var(--blue); text-align:right; }
+.trust-record svg { transition:transform 180ms ease; }
+.trust-record[open] svg { transform:rotate(180deg); }
+.trust-record-body { max-width:80ch; padding:0 0 18px; font-size:.9rem; }
+.trust-record-body a,.trust-scenarios a { display:inline-block; margin-top:8px; color:var(--blue); font-size:.84rem; font-weight:600; }
+.trust-scenarios { margin-top:20px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+.trust-scenarios summary { font-size:.92rem; }
+.trust-scenarios table { margin-top:12px; min-width:540px; }
+.trust-code { font-family:ui-monospace,Consolas,monospace; font-size:.73rem; }
+.trust-boundaries { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1fr); gap:clamp(28px,6vw,92px); margin-top:clamp(42px,7vw,90px); padding-top:30px; border-top:1px solid var(--line); scroll-margin-top:20px; }
+.trust-boundaries h2 { font-size:clamp(2.5rem,4vw,3.6rem); }
+.trust-boundary-list article { border-bottom:1px solid var(--line); padding:15px 0; }
+.trust-boundary-list article:first-child { padding-top:0; }
+.trust-footer-note { margin-top:32px; }
+@media(max-width:760px) { .trust-boundaries { grid-template-columns:1fr; } .trust-metrics > div { padding:18px 12px 18px 0; } .trust-metrics > div:nth-child(even) { padding-left:14px; } .trust-scope { padding:14px; } .trust-record > summary { gap:7px; } .trust-record-name { font-size:.9rem; } .trust-record strong { font-size:.78rem; max-width:110px; } }
+@media(prefers-reduced-motion:reduce) { .trust-record svg { transition:none; } }

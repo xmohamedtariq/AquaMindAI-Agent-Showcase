@@ -1,0 +1,14 @@
+:root {
+  --paper: #fafdf9;
+  --tint: #ecf5f6;
+  --white: #fff;
+  --ink: #102d3a;
+  --body: #394c54;
+  --muted: #52646b;
+  --blue: #07658a;
+  --blue-dark: #034863;
+  --line: #ccd9da;
+  --line-light: #dfe7e5;
+  --heading: 'Instrument Serif', 'Baskerville', 'Georgia', 'Times New Roman', serif;
+  --sans: 'DM Sans', 'Segoe UI', Arial, sans-serif;
+}

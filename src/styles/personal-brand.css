@@ -1,0 +1,33 @@
+/* Personal identity: preserve the supplied MT mark and the AquaMind palette. */
+.social-links .portfolio-link .mt-brand-icon {
+  display: block;
+  width: 28px;
+  height: 28px;
+  max-width: none;
+  flex: 0 0 auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.footer-inner { flex-wrap: wrap; }
+.footer-inner .social-links-footer .developer-signature {
+  width: auto;
+  min-height: 36px;
+  padding-inline: 7px;
+  gap: 8px;
+  border-color: transparent;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.footer-inner .social-links-footer .developer-signature .mt-brand-icon {
+  width: 25px;
+  height: 25px;
+  border-radius: 5px;
+}
+.footer-inner .social-links-footer .developer-signature:hover {
+  color: var(--blue);
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

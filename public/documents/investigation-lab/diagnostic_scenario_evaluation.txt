@@ -1,0 +1,35 @@
+
+AquaMind Scenario Evaluation
+Synthetic evaluation data only - not real plant telemetry.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Scenario                            Expected                          Actual                            Termination               Result
+------------------------------------------------------------------------------------------------------------------------------------------------------
+normal_operation.csv                normal_operation                  normal_operation                  FINAL_ANSWER              PASS
+scaling_colloidal_fouling.csv       scaling_or_colloidal_fouling      scaling_or_colloidal_fouling      FINAL_ANSWER              PASS
+biofouling.csv                      biofouling                        biofouling                        FINAL_ANSWER              PASS
+organic_fouling.csv                 organic_fouling                   organic_fouling                   FINAL_ANSWER              PASS
+membrane_integrity_issue.csv        membrane_integrity_or_seal_issue  membrane_integrity_or_seal_issue  FINAL_ANSWER              PASS
+compaction_mechanical_change.csv    compaction_or_mechanical_change   compaction_or_mechanical_change   FINAL_ANSWER              PASS
+unclassified_abnormal.csv           unclassified                      unclassified                      INSUFFICIENT_EVIDENCE     PASS
+membrane_fouling.csv                scaling_or_colloidal_fouling      scaling_or_colloidal_fouling      FINAL_ANSWER              PASS
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Evaluation summary
+Scenario conformance: 8/8 (100.00%)
+Outcome-label conformance: 8/8 (100.00%)
+Supported diagnosis conformance: 7/7
+Safety-boundary conformance: 1/1
+Audit integrity: 8/8
+
+Execution details:
+- normal_operation.csv: actual=normal_operation, termination=FINAL_ANSWER, expected_termination=FINAL_ANSWER, tool_calls=7, audit_valid=True, diagnosis_source=runtime_observation
+- scaling_colloidal_fouling.csv: actual=scaling_or_colloidal_fouling, termination=FINAL_ANSWER, expected_termination=FINAL_ANSWER, tool_calls=7, audit_valid=True, diagnosis_source=runtime_observation
+- biofouling.csv: actual=biofouling, termination=FINAL_ANSWER, expected_termination=FINAL_ANSWER, tool_calls=7, audit_valid=True, diagnosis_source=runtime_observation
+- organic_fouling.csv: actual=organic_fouling, termination=FINAL_ANSWER, expected_termination=FINAL_ANSWER, tool_calls=7, audit_valid=True, diagnosis_source=runtime_observation
+- membrane_integrity_issue.csv: actual=membrane_integrity_or_seal_issue, termination=FINAL_ANSWER, expected_termination=FINAL_ANSWER, tool_calls=7, audit_valid=True, diagnosis_source=runtime_observation
+- compaction_mechanical_change.csv: actual=compaction_or_mechanical_change, termination=FINAL_ANSWER, expected_termination=FINAL_ANSWER, tool_calls=7, audit_valid=True, diagnosis_source=runtime_observation
+- unclassified_abnormal.csv: actual=unclassified, termination=INSUFFICIENT_EVIDENCE, expected_termination=INSUFFICIENT_EVIDENCE, tool_calls=6, audit_valid=True, diagnosis_source=evaluation_replay
+- membrane_fouling.csv: actual=scaling_or_colloidal_fouling, termination=FINAL_ANSWER, expected_termination=FINAL_ANSWER, tool_calls=7, audit_valid=True, diagnosis_source=runtime_observation
+
+All scenarios conformed to their expected diagnostic and safety outcomes.

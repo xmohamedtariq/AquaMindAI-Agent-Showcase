@@ -1,0 +1,63 @@
+/* Subtle editorial motion. No dependencies, no looping decorative effects. */
+.aqua-reading-progress {
+  position: fixed;
+  z-index: 110;
+  inset: 0 0 auto;
+  height: 2px;
+  background: var(--blue, #07658a);
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+.aqua-motion .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  transition: box-shadow 240ms ease;
+}
+.aqua-motion .site-header.aqua-scrolled { box-shadow: 0 4px 18px rgba(16,45,58,.045); }
+html:has(.aqua-motion) { scroll-padding-top: 94px; }
+.aqua-motion .main-nav a { position: relative; }
+.aqua-motion .main-nav a::after {
+  position: absolute;
+  content: '';
+  left: 0;
+  right: 0;
+  bottom: -7px;
+  height: 1px;
+  background: var(--blue);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 240ms cubic-bezier(.22,1,.36,1);
+}
+.aqua-motion .main-nav a:is(:hover, :focus-visible, [aria-current='location'])::after { transform: scaleX(1); }
+.aqua-motion nav a[aria-current='location'] { color: var(--blue); }
+.aqua-motion :is(.button, .social-links a, .film-play, .dashboard-frame) {
+  transition: transform 240ms cubic-bezier(.22,1,.36,1), background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 240ms ease;
+}
+.aqua-motion .hero-actions .button svg { transition: transform 240ms cubic-bezier(.22,1,.36,1); }
+.aqua-motion .hero-actions .button { text-decoration: none; }
+.aqua-motion :is(.hero-secondary, .text-links a, .evidence-row a, .hero-dashboard figcaption a) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 180ms ease, text-underline-offset 180ms ease;
+}
+.aqua-motion .chart-tabs button { transition: color 180ms ease, border-color 220ms ease; }
+.aqua-motion .tool-row summary, .aqua-motion .chart-table summary, .aqua-motion .more-evidence > summary { transition: color 180ms ease; }
+.aqua-motion .workflow-arrow { transition: transform 280ms cubic-bezier(.22,1,.36,1); }
+@media (hover: hover) and (pointer: fine) {
+  .aqua-motion :is(.button, .social-links a, .film-play):hover { transform: translateY(-2px); }
+  .aqua-motion .hero-actions .button:hover svg { transform: translate(2px,-2px); }
+  .aqua-motion .dashboard-frame:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(16,45,58,.08); }
+  .aqua-motion :is(.hero-secondary, .text-links a, .evidence-row a, .hero-dashboard figcaption a):hover { text-underline-offset: 5px; }
+  .aqua-motion :is(.tool-row, .chart-table, .more-evidence) > summary:hover { color: var(--blue); }
+  .aqua-motion .workflow:hover .workflow-arrow { transform: translateX(3px); }
+}
+.aqua-motion :is(.button, .social-links a, .film-play):active { transform: translateY(0) scale(.98); }
+@media (max-width: 760px) { html:has(.aqua-motion) { scroll-padding-top: 78px; } }
+@media (prefers-reduced-motion: reduce) {
+  html:has(.aqua-motion) { scroll-behavior: auto; }
+  .aqua-motion *, .aqua-motion *::before, .aqua-motion *::after { transition: none !important; animation: none !important; }
+  .aqua-motion :is(.button, .social-links a, .film-play, .dashboard-frame, .hero-actions .button svg, .workflow-arrow):is(:hover,:active) { transform: none; }
+  .aqua-reading-progress { display: none; }
+}

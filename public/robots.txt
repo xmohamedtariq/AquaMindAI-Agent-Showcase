@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xmohamedtariq.github.io/AquaMindAI-Showcase/sitemap.xml
