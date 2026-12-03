@@ -33,3 +33,14 @@ dist/
 *.zip
 backups/
 .backups/
+
+node_modules/
+dist/
+.env
+.env.*
+*.local
+*.bak
+*.bak.*
+*.zip
+backups/
+.backups/
