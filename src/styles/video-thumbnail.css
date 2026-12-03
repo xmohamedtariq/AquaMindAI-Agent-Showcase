@@ -1,0 +1,31 @@
+/* Use the complete film cover as the accessible playback control. */
+.film-stage > .film-thumbnail {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #102d3a;
+  cursor: pointer;
+  overflow: hidden;
+}
+.film-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 200ms ease;
+}
+.film-stage > .film-thumbnail:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: -6px;
+  box-shadow: inset 0 0 0 10px #07658a;
+}
+@media (hover: hover) and (pointer: fine) {
+  .film-thumbnail:hover img { filter: brightness(1.09); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .film-thumbnail img { transition: none; }
+}
