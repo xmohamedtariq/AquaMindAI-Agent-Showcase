@@ -29,3 +29,24 @@
 @media (prefers-reduced-motion: reduce) {
   .film-thumbnail img { transition: none; }
 }
+
+
+/* Product demonstration play overlay */
+.film-thumbnail-demo::after {
+  content: "\25B6";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(48px, 6vw, 76px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: rgba(7, 101, 138, 0.88);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  font-size: 30px;
+  box-shadow: 0 0 24px rgba(34, 201, 230, 0.35);
+  pointer-events: none;
+}

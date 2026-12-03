@@ -8,12 +8,12 @@ export class VideoPlayer extends Component<Props, {playing: boolean; thumbnailFa
     const {videoId,title,subtitle,kind} = this.props
     const id=videoId.trim()
     const available=/^[A-Za-z0-9_-]{11}$/.test(id)
-    const showThumbnail = available && kind === 'intro' && !this.state.thumbnailFailed
+    const showThumbnail = available && !this.state.thumbnailFailed
     return <figure className="film-player" id={kind==='intro'?'intro-video':'demonstration'}>
       <div className="film-stage">
         {available && this.state.playing ? <iframe title={title} src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0`} allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/> : showThumbnail ? (
-          <button type="button" className="film-thumbnail" onClick={()=>this.setState({playing:true})} aria-label={`Play ${title}`}>
-            <img src={`${import.meta.env.BASE_URL}images/intro-thumbnail.webp`} alt="" width={1280} height={720} loading="lazy" decoding="async" onError={()=>this.setState({thumbnailFailed:true})} />
+          <button type="button" className={kind === "demo" ? "film-thumbnail film-thumbnail-demo" : "film-thumbnail"} onClick={()=>this.setState({playing:true})} aria-label={`Play ${title}`}>
+            <img src={`${import.meta.env.BASE_URL}images/${kind === 'intro' ? 'intro-thumbnail.webp' : 'demo-thumbnail.webp'}`} alt="" width={1280} height={720} loading="lazy" decoding="async" onError={()=>this.setState({thumbnailFailed:true})} />
           </button>
         ) : <div className="film-cover">
           <span className="eyebrow">{kind==='intro'?'01 / Introduction':'02 / Live demonstration'}</span>

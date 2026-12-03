@@ -6,7 +6,7 @@
 
 ### Evidence-Grounded Intelligence for Reverse Osmosis Operations
 
-Autonomous Diagnostic Investigations · Engineering Intelligence · Human-Led Decisions
+Autonomous Diagnostic Investigations Â· Engineering Intelligence Â· Human-Led Decisions
 
 <br/>
 
@@ -31,11 +31,11 @@ Autonomous Diagnostic Investigations · Engineering Intelligence · Human-Led De
 
 <br/>
 
-[Overview](#overview) •
-[Product Experience](#product-experience) •
-[Architecture](#system-architecture) •
-[Verification](#engineering-verification) •
-[Documentation](#documentation) •
+[Overview](#overview) â€¢
+[Product Experience](#product-experience) â€¢
+[Architecture](#system-architecture) â€¢
+[Verification](#engineering-verification) â€¢
+[Documentation](#documentation) â€¢
 [Developer](#developer)
 
 </div>
@@ -76,7 +76,7 @@ This repository contains the official interactive showcase of AquaMind AI Agent,
   <img src="public/images/agent-dashboard.webp" width="950" alt="AquaMind AI Diagnostic Investigation Workspace"/>
 </a>
 
-<sub>Original AquaMind AI investigation workspace — illustrative operational data.</sub>
+<sub>Original AquaMind AI investigation workspace â€” illustrative operational data.</sub>
 
 </div>
 
@@ -94,7 +94,7 @@ This repository contains the official interactive showcase of AquaMind AI Agent,
 | Documentation Center | Access technical guides, data requirements and integration references. |
 | Business Impact Calculator | Estimate lost water production and associated gross production value. |
 | Pilot & Collaboration | Explore opportunities for controlled testing and independent validation. |
-| Project Films | Introductory film and end-to-end demonstration — publication pending. |
+| Project Films | Introductory film and end-to-end demonstration â€” publication pending. |
 
 ---
 
@@ -115,7 +115,7 @@ This repository contains the official interactive showcase of AquaMind AI Agent,
 
 AquaMind follows a bounded autonomous execution loop:
 
-**Plan → Act → Observe → Reflect → Decide**
+**Plan â†’ Act â†’ Observe â†’ Reflect â†’ Decide**
 
 ```mermaid
 flowchart TD
@@ -282,29 +282,29 @@ These calculations are illustrative estimates, not verified AquaMind savings or 
 
 ```text
 AquaMindAI-Agent-Showcase/
-│
-├── public/
-│   ├── images/
-│   └── documents/
-│
-├── src/
-│   ├── components/
-│   ├── data/
-│   ├── sections/
-│   ├── styles/
-│   ├── App.tsx
-│   └── main.tsx
-│
-├── scripts/
-│
-├── .github/
-│   └── workflows/
-│       └── deploy-showcase.yml
-│
-├── package.json
-├── vite.config.ts
-├── index.html
-└── README.md
+â”‚
+â”œâ”€â”€ public/
+â”‚   â”œâ”€â”€ images/
+â”‚   â””â”€â”€ documents/
+â”‚
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ components/
+â”‚   â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ sections/
+â”‚   â”œâ”€â”€ styles/
+â”‚   â”œâ”€â”€ App.tsx
+â”‚   â””â”€â”€ main.tsx
+â”‚
+â”œâ”€â”€ scripts/
+â”‚
+â”œâ”€â”€ .github/
+â”‚   â””â”€â”€ workflows/
+â”‚       â””â”€â”€ deploy-showcase.yml
+â”‚
+â”œâ”€â”€ package.json
+â”œâ”€â”€ vite.config.ts
+â”œâ”€â”€ index.html
+â””â”€â”€ README.md
 ```
 
 ---
@@ -383,8 +383,8 @@ Deployment is initiated manually and requires successful completion of the confi
 
 | Film | Description | Status |
 |---|---|---|
-| Intro Film | Cinematic introduction to AquaMind AI Agent and its engineering purpose. | Publication Pending |
-| Demo Film | End-to-end demonstration of the autonomous investigation workflow. | Publication Pending |
+| Intro Film | Cinematic introduction to AquaMind AI Agent and its engineering purpose. | [Watch Intro Film](https://youtu.be/lFxuoLklYUI) |
+| Demo Film | End-to-end demonstration of the autonomous investigation workflow. | [Watch Demo Film](https://youtu.be/jd-OSvMGQy0) |
 
 [Explore Project Films](https://xmohamedtariq.github.io/AquaMindAI-Agent-Showcase/#videos)
 
@@ -416,8 +416,8 @@ The objective is to advance independent validation, engineering reliability, and
 
 **Mechatronics Engineer & AI Solutions Developer**
 
-AI Agents · RAG · MCP Integrations  
-Data Analytics · Intelligent Automation · Engineering Intelligence
+AI Agents Â· RAG Â· MCP Integrations  
+Data Analytics Â· Intelligent Automation Â· Engineering Intelligence
 
 <br/>
 
@@ -452,7 +452,7 @@ Please do not include confidential operational data in public issues.
 
 Developed by [Mohammed Tariq](https://github.com/xmohamedtariq)
 
-© 2026 AquaMind AI
+Â© 2026 AquaMind AI
 
 <br/>
 

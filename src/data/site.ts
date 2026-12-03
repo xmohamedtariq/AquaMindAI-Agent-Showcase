@@ -1,4 +1,4 @@
-﻿const repository = 'https://github.com/xmohamedtariq/AquaMindAI-Agent'
+const repository = 'https://github.com/xmohamedtariq/AquaMindAI-Agent'
 const source = `${repository}/blob/main`
 
 export const site = {
@@ -10,7 +10,7 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/mohammed-tariq-3a1a0824a/',
   // Paste each 11-character YouTube ID after publication; leave empty until ready.
   introVideoId: 'lFxuoLklYUI',
-  demoVideoId: '',
+  demoVideoId: 'jd-OSvMGQy0',
   evidence: {
     tests: `${source}/evidence/tests_coverage.txt`,
     scenarios: `${source}/evidence/diagnostic_scenario_evaluation.txt`,
