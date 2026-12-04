@@ -17,6 +17,8 @@ export default function App() {
     <a className="skip-link" href="#main">Skip to content</a>
     <Navbar />
     <main id="main">
+      <Videos />
+      <Collaboration />
       <Hero />
       <CaseStudy />
       <InvestigationLab />
@@ -24,8 +26,6 @@ export default function App() {
       <TrustCenter />
       <DocumentationCenter />
       <ImpactCalculator />
-      <Collaboration />
-      <Videos />
       <Developer />
     </main>
     <footer className="site-footer"><div className="shell footer-inner"><Logo/><nav aria-label="Footer navigation"><a href={site.repository} target="_blank" rel="noopener noreferrer">Source code</a><a href={site.alternateApp} target="_blank" rel="noopener noreferrer">Streamlit demo</a><a href="#videos">Videos</a></nav><SocialLinks footer /></div></footer>

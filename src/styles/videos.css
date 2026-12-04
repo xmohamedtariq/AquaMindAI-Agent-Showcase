@@ -14,3 +14,19 @@
 .film-player figcaption p, .film-player figcaption a { font-size: .87rem; }
 .film-player figcaption a { display: inline-block; margin-top: 7px; }
 @media(max-width: 760px) { .video-heading, .film-grid { grid-template-columns: minmax(0,1fr); gap: 18px; } .film-grid { gap: 28px; } }
+
+.opening-films {
+  padding-block: clamp(24px, 3vw, 48px);
+  border-bottom: 1px solid var(--line);
+}
+.opening-films .video-heading {
+  margin-block: 14px 24px;
+  grid-template-columns: 3fr 2fr;
+}
+.opening-films h1 {
+  max-width: 24ch;
+  font-size: clamp(2.3rem, 4.3vw, 4.4rem);
+}
+@media (max-width: 760px) {
+  .opening-films .video-heading { grid-template-columns: 1fr; gap: 12px; }
+}

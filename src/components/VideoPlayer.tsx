@@ -13,7 +13,7 @@ export class VideoPlayer extends Component<Props, {playing: boolean; thumbnailFa
       <div className="film-stage">
         {available && this.state.playing ? <iframe title={title} src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0`} allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin"/> : showThumbnail ? (
           <button type="button" className={kind === "demo" ? "film-thumbnail film-thumbnail-demo" : "film-thumbnail"} onClick={()=>this.setState({playing:true})} aria-label={`Play ${title}`}>
-            <img src={`${import.meta.env.BASE_URL}images/${kind === 'intro' ? 'intro-thumbnail.webp' : 'demo-thumbnail.webp'}`} alt="" width={1280} height={720} loading="lazy" decoding="async" onError={()=>this.setState({thumbnailFailed:true})} />
+            <img src={`${import.meta.env.BASE_URL}images/${kind === 'intro' ? 'intro-thumbnail.webp' : 'demo-thumbnail.webp'}`} alt="" width={1280} height={720} loading="eager" decoding="async" onError={()=>this.setState({thumbnailFailed:true})} />
           </button>
         ) : <div className="film-cover">
           <span className="eyebrow">{kind==='intro'?'01 / Introduction':'02 / Live demonstration'}</span>

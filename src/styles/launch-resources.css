@@ -44,7 +44,7 @@
 .impact-bar span { transition:width .25s; }
 .impact-legend { display:flex; justify-content:space-between; gap:10px; margin-top:5px; }
 .launch-actions { display:flex; align-items:center; gap:14px 22px; flex-wrap:wrap; margin-top:25px; font-size:.88rem; }
-.pilot-list article { display:grid; grid-template-columns:36px minmax(0,1fr); gap:12px; padding:20px 0; border-top:1px solid var(--line); }
+.pilot-list article { padding:20px 0; border-top:1px solid var(--line); }
 .pilot-index { color:var(--blue); font-size:.78rem; font-weight:700; padding-top:3px; }
 .pilot-list p { margin-top:5px; font-size:.88rem; }
 .pilot-note { border-top:1px solid var(--line); padding-top:20px; }
