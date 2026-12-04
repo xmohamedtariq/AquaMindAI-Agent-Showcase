@@ -5,10 +5,10 @@ export function Videos() {
   return (
     <section className="video-section opening-films" id="videos" aria-labelledby="videos-title">
       <div className="shell" id="home">
-        <p className="eyebrow eyebrow-rule">AquaMind AI for desalination teams</p>
+        <p className="eyebrow eyebrow-rule">AquaMind AI for reverse osmosis operations</p>
         <div className="video-heading">
-          <h1 id="videos-title">When water production falls, what should an engineer check first?</h1>
-          <p>AquaMind reviews reverse osmosis operating data and explains which causes fit the readings. Meet the founder, then watch a sample investigation.</p>
+          <h1 id="videos-title">Water output is falling. What should your team check first?</h1>
+          <p>For companies that operate and maintain desalination plants, AquaMind turns flow, pressure and water quality records into a diagnostic report. Engineers can review the evidence and choose their next check.</p>
         </div>
         <div className="film-grid">
           <VideoPlayer
@@ -25,7 +25,8 @@ export function Videos() {
           />
         </div>
         <div className="text-links">
-          <a href="#collaboration">Explore the proposed pilot</a>
+          <a href="#product-overview">Why AquaMind?</a>
+          <a href="#collaboration">Discuss a pilot</a>
           <a href={site.liveApp} target="_blank" rel="noopener noreferrer">Try AquaMind AI</a>
         </div>
       </div>

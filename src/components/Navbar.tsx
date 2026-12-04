@@ -5,7 +5,7 @@ import '../styles/navigation.css'
 
 type NavLink = { label: string; href: string; external?: boolean }
 const groups: { label: string; links: NavLink[] }[] = [
-  { label: 'Product', links: [{ label: 'Sample case', href: '#case-study' }, { label: 'Case library', href: '#investigation-lab' }, { label: 'Product tour', href: '#product-tour' }, { label: 'Impact calculator', href: '#impact' }] },
+  { label: 'Product', links: [{ label: 'Why AquaMind?', href: '#product-overview' }, { label: 'Who it serves', href: '#customers' }, { label: 'Sample case', href: '#case-study' }, { label: 'Case library', href: '#investigation-lab' }, { label: 'Product tour', href: '#product-tour' }, { label: 'Impact calculator', href: '#impact' }] },
   { label: 'Technology', links: [{ label: 'Architecture', href: '#technology' }, { label: 'Trust center', href: '#verification' }, { label: 'Safety & boundaries', href: '#safety' }] },
   { label: 'Resources', links: [{ label: 'Documentation', href: '#documentation' }, { label: 'Incubation & pilot', href: '#collaboration' }, { label: 'Agent specification', href: site.evidence.specification, external: true }, { label: 'Source code', href: site.repository, external: true }, { label: 'Engineering validation', href: site.evidence.quality, external: true }] },
 ]

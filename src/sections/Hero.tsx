@@ -6,14 +6,14 @@ export function Hero() {
   return (
     <section className="shell hero" id="product-overview" aria-labelledby="hero-title">
       <div className="hero-copy">
-        <p className="eyebrow eyebrow-rule">Reverse osmosis diagnostics</p>
-        <h2 id="hero-title">Why is permeate<br className="desktop-break" /> flow <em>falling?</em></h2>
-        <p className="hero-description">AquaMind is a web-based AI agent for reverse osmosis diagnostics. Upload operational data, investigate changes in flow, pressure and salt rejection, and identify what to check next.</p>
+        <p className="eyebrow eyebrow-rule">Why AquaMind?</p>
+        <h2 id="hero-title">From a falling flow trend to a specific next check.</h2>
+        <p className="hero-description">A dashboard can show when output dropped. An engineer still has to compare pressure and salt rejection, consult references and explain which cause fits. AquaMind brings those steps into one investigation that another engineer can review.</p>
+        <p className="hero-description">In the simulated case below, flow fell from 45.0 to 36.9 m³/h. The pattern fit both scaling and colloidal fouling. The report called for feedwater chemistry and pressure readings by stage to distinguish them.</p>
         <div className="hero-actions">
-          <a className="button button-primary" href={site.liveApp} target="_blank" rel="noopener noreferrer">Explore AquaMind <svg style={{ marginLeft: 8 }} width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg></a>
-          <a className="hero-secondary" href={site.alternateApp} target="_blank" rel="noopener noreferrer">Streamlit edition</a>
+          <a className="button button-primary" href={site.liveApp} target="_blank" rel="noopener noreferrer">Try AquaMind AI <svg style={{ marginLeft: 8 }} width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg></a>
+          <a className="hero-secondary" href="#case-study">Inspect the sample readings</a>
         </div>
-        <div className="text-links"><a href="#case-study">View the sample investigation</a></div>
       </div>
       <figure className="hero-dashboard">
         <DashboardMosaic />

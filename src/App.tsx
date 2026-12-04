@@ -1,3 +1,4 @@
+import { Customers } from './sections/Customers'
 import { DocumentationCenter } from './sections/DocumentationCenter'
 import { ImpactCalculator } from './sections/ImpactCalculator'
 import { Collaboration } from './sections/Collaboration'
@@ -18,14 +19,15 @@ export default function App() {
     <Navbar />
     <main id="main">
       <Videos />
-      <Collaboration />
       <Hero />
+      <Customers />
       <CaseStudy />
+      <ImpactCalculator />
+      <Collaboration />
       <InvestigationLab />
       <InteractiveArchitecture />
       <TrustCenter />
       <DocumentationCenter />
-      <ImpactCalculator />
       <Developer />
     </main>
     <footer className="site-footer"><div className="shell footer-inner"><Logo/><nav aria-label="Footer navigation"><a href={site.repository} target="_blank" rel="noopener noreferrer">Source code</a><a href={site.alternateApp} target="_blank" rel="noopener noreferrer">Streamlit demo</a><a href="#videos">Videos</a></nav><SocialLinks footer /></div></footer>
