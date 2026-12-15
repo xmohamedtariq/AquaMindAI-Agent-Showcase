@@ -353,9 +353,15 @@ node scripts/check-investigation-data.cjs
 
 node scripts/check-launch-readiness.cjs
 
-node scripts/check-public-release.cjs https://xmohamedtariq.github.io/AquaMindAI-Agent-Showcase/
-
 npm audit --audit-level=high
+```
+
+To verify the deployable artifact, use a clean checkout and follow the same order as the Pages workflow. Configure the public URL before building, then check `dist/` against that same URL:
+
+```bash
+node scripts/configure-site-url.cjs https://xmohamedtariq.github.io/AquaMindAI-Agent-Showcase/
+npm run build
+node scripts/check-public-release.cjs https://xmohamedtariq.github.io/AquaMindAI-Agent-Showcase/
 ```
 
 ---
